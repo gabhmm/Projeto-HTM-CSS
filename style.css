@@ -5,8 +5,9 @@ main {
     box-shadow: 1px 1px 15px 0px rgba(0,0,0,0.75);
 
     margin-inline: auto;
-    margin-top: 40px;
+    margin-top: 50px;
     max-width: 400px;
+    max-height: 400px;
     padding: 20px;
 
     text-align: center
@@ -23,4 +24,18 @@ main {
     text-decoration: none;
     border-radius: 10px;
     padding: 10px;
+    font-size: 15px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    font-size: 24px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+
+h2 {
+    font-size: 18px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-style: normal;    
 }
